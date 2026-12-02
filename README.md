@@ -44,6 +44,9 @@ Whether you're playing on PC or mobile, Trip Hub aims to provide a consistent an
 
 ![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/PrecisionLock%20UI.png?raw=true)
 
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Space0999/Trip-Hub-Elite/refs/heads/main/PrecisionLock/Main.lua"))()
+```
 
 Precision Lock is a standalone project, while Trip Hub offers a broader collection of features and functionalities.
 
@@ -58,11 +61,7 @@ Precision Lock is a standalone project, while Trip Hub offers a broader collecti
 
 *Compatibility may vary depending on the Roblox experience and future updates.*
 
-## 📸 Preview
 
-> Screenshots and demonstrations coming soon!
-
-<!-- screenshots here -->
 
 ## 🛠️ Development
 
