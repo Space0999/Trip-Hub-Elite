@@ -30,6 +30,8 @@ Whether you're playing on PC or mobile, Trip Hub aims to provide a consistent an
 
 ## 🎯 Precision Lock
 
+![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/PrecisionLock%20Logo.png?raw=true)
+
 **Precision Lock** is a separate project developed as a universal aiming and visual customization menu for Roblox.
 
 ### Features
@@ -39,6 +41,9 @@ Whether you're playing on PC or mobile, Trip Hub aims to provide a consistent an
 - ⚙️ Multiple customization options
 - 🎨 Dedicated interface
 - 🌎 Universal menu concept
+
+![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/PrecisionLock%20UI.png?raw=true)
+
 
 Precision Lock is a standalone project, while Trip Hub offers a broader collection of features and functionalities.
 
