@@ -8,9 +8,13 @@
   🚀 Multi-Game Support • 📱 Mobile & PC • ⚙️ Universal Menu
 </p>
 
+
+![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/PrecisionLock%20Logo.png?raw=true)
+
+
 ---
 
-## About Trip Hub ![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/Trip%20Hub%20Logo.png?raw=true)
+## About Trip Hub ![Logo](https://github.com/Space0999/Trip-Hub-Elite/blob/main/Images/Banner_Precisionlock.png?raw=true)
 
 **Trip Hub** is an advanced Roblox script hub designed to provide a complete collection of features through a modern and intuitive interface.
 
